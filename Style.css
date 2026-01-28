@@ -1,0 +1,106 @@
+/* Navbar Styling */
+.navbar {
+    background-color: #343a40 !important; /* Dark background for the navbar */
+}
+
+.navbar-brand {
+    font-family: 'Great Vibes', cursive; /* Elegant script font for branding */
+    color: #ff6347 !important; /* Reddish tone to highlight brand name */
+    font-size: 15px; /* Smaller font for brand */
+}
+
+.nav-link {
+    color: grey !important; /* Grey colored navigation links */
+}
+
+.btn-book {
+    background-color: #ffc107; /* Bright yellow background for button */
+    border: none; /* Removes default border */
+    color: black; /* Black text for contrast */
+}
+
+
+/* Hero Section Styling */
+.hero {
+    background: url('Screenshots/image1.png') center/cover no-repeat; /* Full-screen hero background image */
+    height: 400px; /* Adjusts height of hero section */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centers content horizontally and vertically */
+}
+
+.hero-title {
+    font-family: 'Great Vibes', cursive; /* Script font for hero title */
+    font-size: 40px; /* Title font size */
+    color: #d63c2f; /* Red tone for title */
+    font-weight: bold;
+    text-transform: capitalize; /* Capitalizes each word */
+    margin-bottom: 10px; /* Space below the title */
+}
+
+.hero-subtitle {
+    font-size: 45px; /* Subtitle font size */
+    color: #222; /* Dark gray color for subtitle text */
+    text-transform: uppercase; /* Makes subtitle uppercase */
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center; /* Centers all text in hero section */
+}
+
+/* All Title Styling */
+.catering-title {
+    font-family: 'Dancing Script', cursive; /* Handwritten style font */
+    color: #f04e30; /* Bright red-orange color */
+    font-size: 48px; /* Large size for visibility */
+    font-weight: 400; /* Light font weight for elegant look */
+    margin-bottom: 50px; /* Adds space below the title */
+    letter-spacing: 0px; /* Maintains natural script spacing */
+}
+
+/* Book Table Section Background Styling */
+.book-table-section {
+    background: url('Screenshots/booktabmod.png') no-repeat center center/cover; /* Background image setup */
+    height: 100vh; /* Full viewport height */
+    position: relative;
+}
+
+/* Positioning and Styling Booking Form */
+.booking-form {
+    position: absolute;
+    top: 38%; /* Vertical position from top */
+    left: 5%; /* Horizontal offset from left */
+    transform: translateY(-50%); /* Centers form vertically */
+    background: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+    padding: 30px;
+    border-radius: 10px; /* Rounded corners */
+    width: 500px; /* Fixed width */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Drop shadow for depth */
+}
+
+/* Footer Styling */
+.social-icons a {
+    margin: 0 10px; /* Spacing between social icons */
+    color: white; /* White icon color */
+    font-size: 20px; /* Icon size */
+}
+
+.newsletter input {
+    border-radius: 5px; /* Rounded corners for input field */
+    padding: 5px; /* Padding inside input */
+}
+
+.newsletter .btn-subscribe {
+    background-color: #ffc107; /* Yellow subscribe button */
+    border: none; /* No border */
+}
+
+
+
+
+
